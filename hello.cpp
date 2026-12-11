@@ -1,6 +1,6 @@
 #include <iostream>
 
 int main() {
-    std::cout << "Hello from my first commit!" << std::endl;
+    std::cout << "Hello from my second commit!" << std::endl;
     return 0;
 }
